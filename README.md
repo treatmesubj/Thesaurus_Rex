@@ -41,7 +41,7 @@ Common English phrases & idioms such as `tongue-in-cheek` or `dime-a-dozen` some
 
 ```
 john@spectre:~
-$ python thesr.py -w purport -v
+$ python -m thesr.thesr -w purport -v
 
 [purport!]
 
